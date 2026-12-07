@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://arvtekearn.github.io/studio3-convert/sitemap.xml
+Sitemap: https://arvtekearn.github.io/photo-dates-back/sitemap.xml

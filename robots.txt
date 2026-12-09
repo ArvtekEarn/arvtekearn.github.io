@@ -11,3 +11,4 @@ Sitemap: https://arvtekearn.github.io/firestore-stripe-payments-kit/sitemap.xml
 Sitemap: https://arvtekearn.github.io/doxygen-comments-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/autodocstring-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/import-cost-maintained/sitemap.xml
+Sitemap: https://arvtekearn.github.io/mailchimp-firebase-sync-kit/sitemap.xml

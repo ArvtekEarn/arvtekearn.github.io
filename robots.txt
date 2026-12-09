@@ -7,3 +7,4 @@ Sitemap: https://arvtekearn.github.io/procreate-convert/sitemap.xml
 Sitemap: https://arvtekearn.github.io/clip-convert/sitemap.xml
 Sitemap: https://arvtekearn.github.io/single-line-text/sitemap.xml
 Sitemap: https://arvtekearn.github.io/lightburn-convert/sitemap.xml
+Sitemap: https://arvtekearn.github.io/firestore-stripe-payments-kit/sitemap.xml

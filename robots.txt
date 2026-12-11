@@ -15,3 +15,4 @@ Sitemap: https://arvtekearn.github.io/mailchimp-firebase-sync-kit/sitemap.xml
 Sitemap: https://arvtekearn.github.io/eu-style-check/sitemap.xml
 Sitemap: https://arvtekearn.github.io/bash-debug-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/codemetrics-maintained/sitemap.xml
+Sitemap: https://arvtekearn.github.io/sitemap.xml

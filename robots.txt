@@ -13,3 +13,5 @@ Sitemap: https://arvtekearn.github.io/autodocstring-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/import-cost-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/mailchimp-firebase-sync-kit/sitemap.xml
 Sitemap: https://arvtekearn.github.io/eu-style-check/sitemap.xml
+Sitemap: https://arvtekearn.github.io/bash-debug-maintained/sitemap.xml
+Sitemap: https://arvtekearn.github.io/codemetrics-maintained/sitemap.xml

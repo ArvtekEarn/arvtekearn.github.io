@@ -18,4 +18,5 @@ Sitemap: https://arvtekearn.github.io/codemetrics-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/pub-convert/sitemap.xml
 Sitemap: https://arvtekearn.github.io/exchange-connector-scan/sitemap.xml
 Sitemap: https://arvtekearn.github.io/auth0-node22-check/sitemap.xml
+Sitemap: https://arvtekearn.github.io/auto-rename-tag-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sitemap.xml

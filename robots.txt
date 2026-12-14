@@ -20,4 +20,5 @@ Sitemap: https://arvtekearn.github.io/exchange-connector-scan/sitemap.xml
 Sitemap: https://arvtekearn.github.io/auth0-node22-check/sitemap.xml
 Sitemap: https://arvtekearn.github.io/auto-rename-tag-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/docdrift/sitemap.xml
+Sitemap: https://arvtekearn.github.io/prettier-eslint-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sitemap.xml

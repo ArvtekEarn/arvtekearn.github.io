@@ -25,3 +25,4 @@ Sitemap: https://arvtekearn.github.io/image-preview-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/code-runner-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/retender-radar/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sitemap.xml
+Sitemap: https://arvtekearn.github.io/send-as-rescue/sitemap.xml

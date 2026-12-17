@@ -30,3 +30,4 @@ Sitemap: https://arvtekearn.github.io/aaf-to-bitwig/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sepa-convert/sitemap.xml
 Sitemap: https://arvtekearn.github.io/clang-format-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/beautify-maintained/sitemap.xml
+Sitemap: https://arvtekearn.github.io/msca-pf-checker/sitemap.xml

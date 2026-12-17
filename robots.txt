@@ -27,3 +27,4 @@ Sitemap: https://arvtekearn.github.io/retender-radar/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sitemap.xml
 Sitemap: https://arvtekearn.github.io/send-as-rescue/sitemap.xml
 Sitemap: https://arvtekearn.github.io/aaf-to-bitwig/sitemap.xml
+Sitemap: https://arvtekearn.github.io/sepa-convert/sitemap.xml

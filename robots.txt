@@ -26,7 +26,7 @@ Sitemap: https://arvtekearn.github.io/code-runner-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/retender-radar/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sitemap.xml
 Sitemap: https://arvtekearn.github.io/send-as-rescue/sitemap.xml
-Sitemap: https://arvtekearn.github.io/aaf-to-bitwig/sitemap.xml
+Sitemap: https://aaf-to-bitwig.pages.dev/sitemap.xml
 Sitemap: https://arvtekearn.github.io/sepa-convert/sitemap.xml
 Sitemap: https://arvtekearn.github.io/clang-format-maintained/sitemap.xml
 Sitemap: https://arvtekearn.github.io/beautify-maintained/sitemap.xml
